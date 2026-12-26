@@ -1,0 +1,201 @@
+text,category
+I was charged twice this month,billing
+My bill is much higher than last month,billing
+Why is there an extra fee on my invoice,billing
+I want a refund for the wrong charge,billing
+The discount promised to me is missing from my bill,billing
+My payment went through but it still shows unpaid,billing
+I cannot understand the charges on my statement,billing
+You billed me for a service I never ordered,billing
+Please send me a copy of my last invoice,billing
+Automatic payment took money two times,billing
+The late fee is unfair because I paid on time,billing
+My monthly price went up without any notice,billing
+I need to change my payment method,billing
+The refund has not reached my account yet,billing
+Thanks for correcting my bill so quickly,billing
+My credit card was charged after I cancelled,billing
+How can I pay my bill online,billing
+The total on my receipt is wrong,billing
+I am being charged for a modem I returned,billing
+Can I move my billing date to next week,billing
+The promo price expired too early,billing
+Your charges are far too expensive,billing
+I still see the old plan price on my invoice,billing
+There is a mistake in the tax amount,billing
+I paid cash at the office but got no receipt,billing
+Please stop charging me for the movie package,billing
+My balance is showing the wrong amount,billing
+I was not told about the activation fee,billing
+Can I get a monthly statement by email,billing
+The overcharge has happened three months in a row,billing
+I am very happy with the new lower bill,billing
+You took money from my bank without permission,billing
+The invoice has someone else's name on it,billing
+I want to know when my next payment is due,billing
+Extra data charges appeared on my bill,billing
+My coupon did not apply at checkout,billing
+The cancellation fee is ridiculous,billing
+I was promised a credit that never came,billing
+Please explain the roaming charges,billing
+Online payment page keeps declining my card payment,billing
+I would like to switch to yearly billing,billing
+My bill arrived after the due date,billing
+The amount deducted does not match the invoice,billing
+I have been overpaying for months,billing
+Thank you for refunding the double charge,billing
+Is there any cheaper billing option for me,billing
+Why did my bill double this month,billing
+The installation was supposed to be free but I was billed,billing
+I dispute this charge on my account,billing
+Payment confirmation was never sent to me,billing
+My internet keeps disconnecting every few minutes,technical
+The connection is very slow in the evening,technical
+My router lights are blinking red,technical
+There has been no signal since morning,technical
+The wifi does not reach my bedroom,technical
+My phone line has a loud noise,technical
+TV channels freeze and pixelate,technical
+I cannot log in to the app because it crashes,technical
+The modem restarts by itself,technical
+Download speed is far below what I pay for,technical
+Internet is completely down in our area,technical
+Video calls drop all the time,technical
+The set top box will not turn on,technical
+I keep getting an error code on the screen,technical
+Email service is not working,technical
+"The new router is working perfectly, thank you",technical
+How do I reset my wifi password,technical
+My streaming keeps buffering,technical
+The cable outside my house is damaged,technical
+I have no dial tone on the landline,technical
+Online backup fails every night,technical
+The security software is blocking everything,technical
+Ping is too high for online games,technical
+The remote control does not respond,technical
+Websites are not loading on any device,technical
+The speed test shows only two megabits,technical
+My connection dies whenever it rains,technical
+The app shows a blank white screen,technical
+Can you help me set up the new modem,technical
+Sound is out of sync on TV channels,technical
+The signal is weak since the last update,technical
+I cannot connect my laptop to the network,technical
+Internet stops working during office hours,technical
+The fiber box is beeping continuously,technical
+My calls cannot be received,technical
+The technician fixed the line and it works great now,technical
+Device protection app will not install,technical
+The screen says no service,technical
+Upload speed is terrible for my work,technical
+The wifi network has disappeared,technical
+Firmware update broke my router,technical
+I see frequent outages this week,technical
+The port on the modem is broken,technical
+Picture quality on TV is very poor,technical
+The website gives a server error when I sign in,technical
+My static IP stopped working,technical
+The internet is fast and stable after the repair,technical
+Bluetooth remote pairing keeps failing,technical
+Voicemail is not recording messages,technical
+Power adapter of the router is burning hot,technical
+The staff at your office were very rude to me,service
+I waited an hour on hold and nobody answered,service
+The technician never showed up for the appointment,service
+Your agent hung up on me,service
+Nobody has called me back as promised,service
+"The support team was very helpful, thank you",service
+I have explained my problem five times to different people,service
+The installer left a mess in my house,service
+Customer service is extremely slow to respond,service
+The representative gave me wrong information,service
+I want to speak to a manager about your staff,service
+My complaint from last week is still ignored,service
+The chat support just sends automatic replies,service
+The technician arrived three hours late,service
+Your employee was polite and solved everything,service
+I was transferred again and again,service
+The shop closed early while I was waiting in line,service
+No one replies to my emails,service
+The agent did not listen to me at all,service
+Booking an appointment is very difficult,service
+The salesperson forced me to buy an extra package,service
+I am disappointed with how your team treated me,service
+The visit was cancelled without telling me,service
+Great service from the lady on the helpline,service
+Your helpline is never available at night,service
+The engineer did not explain anything,service
+I was promised a call within a day,service
+The queue at the service center is too long,service
+Support closed my ticket without solving it,service
+The staff did not know about your own offers,service
+Please send a more experienced technician,service
+The operator was impatient and shouted,service
+It took two weeks to get someone to visit,service
+I appreciate the quick follow up from your team,service
+Your callback system does not work,service
+The receptionist ignored me,service
+What are the opening hours of your service center,service
+The agent refused to help me with my request,service
+I keep getting different answers from your staff,service
+The installation appointment was delayed twice,service
+Your team never keeps its word,service
+The worker was careless with my equipment,service
+Can I schedule a home visit on Saturday,service
+Support was friendly but took too long,service
+Nobody apologised for the missed appointment,service
+The customer care person was excellent,service
+I had to visit the office four times,service
+Your staff lack basic manners,service
+The response to my request has been very poor,service
+The helpline music plays forever and no human answers,service
+What internet plans do you offer,general
+I would like to upgrade my package,general
+Do you have any student offers,general
+Please update my home address,general
+How do I cancel my subscription,general
+I want to change my registered phone number,general
+Is fiber available in my area,general
+I am moving to a new city next month,general
+Can I add a second line to my account,general
+What is included in the family plan,general
+"I love your company, keep it up",general
+Please send me information about new offers,general
+How long is the contract period,general
+Can I pause my account while travelling,general
+I want to transfer the account to my brother,general
+Where is your nearest branch,general
+Do you provide services for small offices,general
+Please stop sending me promotional messages,general
+I want to downgrade to a basic plan,general
+What documents are needed for a new connection,general
+Is there a loyalty reward program,general
+I am thinking about switching to another provider,general
+Could you tell me my contract end date,general
+How can I change my account name,general
+Overall I am satisfied with your company,general
+Do you have an annual package,general
+I want to add the TV package,general
+Can I keep my number if I move,general
+What is your privacy policy,general
+Please correct the spelling of my name,general
+Are there any holiday discounts,general
+I need details about your security add on,general
+Which plan is best for working from home,general
+I want to close my account,general
+Can my family share one account,general
+How do I refer a friend,general
+Do you offer a trial period,general
+Please change my email address,general
+What speeds are available with fiber,general
+I am not sure this plan suits me anymore,general
+Your new website looks nice,general
+When will the new plans launch,general
+Can I get a paperless account,general
+I have a suggestion for your company,general
+How do I become a business customer,general
+Is there a senior citizen plan,general
+Please confirm that my request was received,general
+I may not renew my contract this year,general
+Tell me about your streaming bundle,general
+Just wanted to say thanks,general
