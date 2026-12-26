@@ -12,7 +12,7 @@ def load():
     return df
 
 df = load()
-page = st.sidebar.radio("Menu", ["Dashboard", "Customer"])
+page = st.sidebar.radio("Menu", ["Dashboard", "Customer", "Tickets"])
 
 if page == "Dashboard":
     st.title("Dashboard")
@@ -24,6 +24,24 @@ if page == "Dashboard":
                            labels={"x": "Factor", "y": "Average influence on risk"}))
     st.subheader("Highest-risk customers")
     st.dataframe(df.nlargest(10, "risk")[["customerID", "Contract", "tenure", "risk"]])
+
+elif page == "Tickets":
+    import services
+    st.title("Support Tickets")
+    cid = st.selectbox("Customer ID", df["customerID"])
+    text = st.text_area("Complaint")
+    if st.button("Save ticket"):
+        if text.strip():
+            result = services.add_ticket(cid, text)
+            a, b, c = st.columns(3)
+            a.metric("Category", result["category"])
+            b.metric("Sentiment", result["sentiment"])
+            c.metric("Priority", result["priority"])
+        else:
+            st.warning("Please type the complaint.")
+    st.subheader("All tickets")
+    st.dataframe(services.get_tickets())
+
 else:
     st.title("Customer")
     cid = st.selectbox("Customer ID", df["customerID"])
