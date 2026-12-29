@@ -8,3 +8,4 @@ streamlit==1.62.0
 plotly
 transformers
 torch
+google-genai
