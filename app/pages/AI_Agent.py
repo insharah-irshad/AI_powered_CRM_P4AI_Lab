@@ -19,7 +19,9 @@ try:
     complaints = t[(t["customerID"] == cid) & (t["status"] == "open")]["text"].tolist()
 except Exception as e:
     st.warning(f"Could not read tickets: {e}")
-st.write("Open complaints:", complaints or "none")
+st.write("**Open complaints:**")
+for c in complaints or ["None"]:
+    st.write("-", c)
 
 language = st.radio("Language", ["English", "Roman Urdu"], horizontal=True)
 question = st.text_input("Ask something (optional)")

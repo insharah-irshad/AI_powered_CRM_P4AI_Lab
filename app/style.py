@@ -2,6 +2,9 @@ import streamlit as st
 
 CSS = """
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+html, body, h1, h2, h3, p, li, label, input, textarea, button, [data-testid="stMetricValue"] {
+  font-family: 'Poppins', sans-serif !important; }
 @keyframes rise { from {opacity:0; transform:translateY(24px)} to {opacity:1; transform:none} }
 @keyframes flow { 0% {background-position:0% 50%} 50% {background-position:100% 50%} 100% {background-position:0% 50%} }
 
@@ -28,6 +31,10 @@ h1 { background: linear-gradient(90deg, #a78bfa, #22d3ee, #f472b6, #a78bfa);
   box-shadow: 0 0 22px rgba(34,211,238,.5); }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+[data-testid="stSidebarNavLink"] { border-radius:10px; transition:all .2s; }
+[data-testid="stSidebarNavLink"]:hover { transform:translateX(5px); }
+[data-testid="stSidebarNavLink"][aria-current="page"] {
+  background:linear-gradient(90deg,#7c3aed,#0891b2); }
 </style>
 """
 

@@ -17,7 +17,7 @@ MODEL_RESULTS = pd.DataFrame(
      "Precision": [0.658, 0.656, 0.661],
      "Recall": [0.567, 0.505, 0.532],
      "F1": [0.609, 0.571, 0.590],
-     "ROC-AUC": [0.842, 0.842, 0.845]})
+     "ROC-AUC": [0.842, 0.842, 0.840]})
 
 
 # ---------- helpers ----------
@@ -315,16 +315,56 @@ def churn_page():
 
 
 # ---------- menu ----------
-PAGES = {"Dashboard": dashboard, "Customers": customers_page,
-         "Tickets": tickets_page, "Churn Analysis": churn_page}
+def all_customers():
+    st.title("All Customers")
+    risk_table(services.get_customers().sort_values("risk", ascending=False).head(500))
+    st.caption("Showing the 500 highest-risk customers.")
+
+
+def revenue_report():
+    st.title("Revenue at Risk")
+    df = services.get_customers()
+    df["revenue_at_risk"] = df["risk"] * df["MonthlyCharges"]
+    st.metric("Expected monthly revenue at risk", f"${df['revenue_at_risk'].sum():,.0f}")
+    top = df.nlargest(20, "revenue_at_risk")[
+        ["customerID", "Contract", "MonthlyCharges", "risk", "revenue_at_risk"]]
+    st.dataframe(top, hide_index=True, width="stretch")
+    st.download_button("Download report", top.to_csv(index=False), "revenue_at_risk.csv")
+
+
+def complaint_report():
+    st.title("Complaint Summary")
+    t = services.get_tickets()
+    if t.empty:
+        st.info("No tickets yet.")
+        return
+    a, b = st.columns(2)
+    a.plotly_chart(px.pie(t, names="category", title="Category", hole=0.5), width="stretch")
+    b.plotly_chart(px.pie(t, names="sentiment", title="Sentiment", hole=0.5), width="stretch")
+    st.download_button("Download tickets", t.to_csv(index=False), "tickets.csv")
+
 
 if not services.DB.exists():
     st.error("Database not found. Run `python load_data.py` first, then refresh.")
     st.stop()
 
-page = st.sidebar.radio("Menu", list(PAGES))
+
+def page(source, title, icon, **kwargs):
+    return st.Page(source, title=title, icon=f":material/{icon}:", **kwargs)
+
+
+nav = st.navigation({
+    "Overview": [page(dashboard, "Dashboard", "dashboard", default=True)],
+    "Customers": [page(all_customers, "All Customers", "group"),
+                  page(customers_page, "Customer Profile", "person")],
+    "Support": [page(tickets_page, "Tickets", "support_agent")],
+    "Intelligence": [page(churn_page, "Churn Analysis", "trending_down"),
+                     page("pages/What_If.py", "What-If", "tune"),
+                     page("pages/AI_Agent.py", "AI Agent", "smart_toy")],
+    "Reports": [page(revenue_report, "Revenue at Risk", "payments"),
+                page(complaint_report, "Complaint Summary", "pie_chart")],
+})
 if "flash" in st.session_state:
     st.success(st.session_state.pop("flash"))
-PAGES[page]()
-
 style.apply()
+nav.run()
