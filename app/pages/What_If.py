@@ -1,5 +1,6 @@
 import pandas as pd
 import streamlit as st
+import style
 from ml import churn
 
 @st.cache_data
@@ -42,3 +43,6 @@ a.metric("Risk now", f"{before:.0%}")
 b.metric("Risk with offer", f"{after:.0%}",
          delta=f"{(after - before) * 100:+.0f} points", delta_color="inverse")
 st.caption("Model estimates based on past patterns. They do not prove an offer will work.")
+
+
+style.apply()

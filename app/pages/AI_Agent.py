@@ -1,5 +1,6 @@
 import pandas as pd
 import streamlit as st
+import style
 from google import genai
 from ml import churn
 import services
@@ -49,3 +50,6 @@ Answer in {language}. Do not invent facts, prices or discounts."""
             st.caption("AI draft. Check it before sending.")
         else:
             st.error(f"AI is unavailable, try again shortly: {error}")
+
+
+style.apply()

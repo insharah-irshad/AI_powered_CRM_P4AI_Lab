@@ -2,6 +2,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+import style
 import services
 
 st.set_page_config(page_title="AI CRM", layout="wide")
@@ -325,3 +326,5 @@ page = st.sidebar.radio("Menu", list(PAGES))
 if "flash" in st.session_state:
     st.success(st.session_state.pop("flash"))
 PAGES[page]()
+
+style.apply()
