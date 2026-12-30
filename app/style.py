@@ -35,8 +35,10 @@ h1 { background: linear-gradient(90deg, #a78bfa, #22d3ee, #f472b6, #a78bfa);
 [data-testid="stSidebarNavLink"]:hover { transform:translateX(5px); }
 [data-testid="stSidebarNavLink"][aria-current="page"] {
   background:linear-gradient(90deg,#7c3aed,#0891b2); }
+h1 { background:none !important; color:#ffffff !important; -webkit-text-fill-color:#ffffff; animation:none !important; }
 </style>
 """
 
 def apply():
     st.markdown(CSS, unsafe_allow_html=True)
+
